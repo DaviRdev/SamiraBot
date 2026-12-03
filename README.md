@@ -86,3 +86,35 @@ ollama pull bge-m3
    ```bash
    py mascote_samira.py
    ```
+
+
+
+---
+
+## 🖥️ Passo 4 (Opcional): Criar Atalho com Ícone na Área de Trabalho
+
+Para abrir a SamiraBot com dois cliques — **sem precisar do VS Code e sem abrir a janela preta do terminal**:
+
+### 1. Gerar o ícone (`.ico`) a partir da sprite
+Abra o terminal dentro da pasta `SamiraBot` e execute:
+
+```bash
+py -c "from PIL import Image; Image.open('sprites/02_piscando.png').convert('RGBA').save('samira.ico', format='ICO', sizes=[(256,256),(64,64),(48,48),(32,32),(16,16)])"
+```
+
+### 2. Criar o atalho no Windows
+1. Clique com o botão direito em um espaço vazio da **Área de Trabalho** → **Novo** → **Atalho**.
+2. Em **Digite o local do item**, cole o comando abaixo trocando pelo caminho real da sua pasta:
+   ```text
+   pyw "C:\Caminho\Para\SamiraBot\mascote_samira.py"
+   ```
+3. Clique em **Avançar**, digite **`SamiraBot`** e clique em **Concluir**.
+
+### 3. Aplicar o ícone da SamiraBot
+1. Clique com o botão direito no atalho **`SamiraBot`** → **Propriedades**.
+2. Em **Iniciar em**, coloque o caminho da pasta do projeto (ex.: `C:\Caminho\Para\SamiraBot`).
+3. Clique em **Alterar Ícone...** → **Procurar...**, escolha o arquivo **`samira.ico`** gerado no passo 1 e confirme em **OK** duas vezes.
+
+> **Bônus (iniciar junto com o PC):** aperte `Win + R`, digite `shell:startup`, aperte **Enter** e cole uma cópia desse atalho lá dentro.
+
+   
